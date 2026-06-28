@@ -325,13 +325,13 @@ The dashboard includes:
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/IPL-Winning-Probability-Predictor.git
+git clone https://github.com/sameershaiks13/Ipl-Winning-Team-Predection.git
 ```
 
 Move into the folder
 
 ```bash
-cd IPL-Winning-Probability-Predictor
+cd Ipl-Winning-Team-Predection
 ```
 
 Create virtual environment
